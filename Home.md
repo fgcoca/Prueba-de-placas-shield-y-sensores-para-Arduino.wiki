@@ -1,0 +1,42 @@
+Bienvenido a la wiki de Prueba de placas de control, shield y sensores para Arduinoi!
+
+# Keyestudio
+Las placas controladoras que más utilizaré son las de las imágenes, aunque también se verán y analizarán otras de essta marca y de otras marcas.
+
+![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/0-Portada/UNO-con-pines.png) | ![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/0-Portada/UNO-easy-plug.png)
+
+Estas placas se pueden programar tanto de forma visual o bloques como mediante código,
+  * ArduinoBlocks, un editor gráfico online gratuito.
+  * Scratch.
+  * Create Arduino, un servicio web para programar la placa Arduino en su lenguaje de programación: https://create.arduino.cc/editor.
+  * Python, no directamente, sino configurando la placa para ello.
+  * El IDE de Arduino, descargable desde https://www.arduino.cc/en/Main/Software
+
+Aquí vamos a usar el sistema que mas nos interese en cada caso dando por sentado que el lector conoce su utilización.
+
+Comenzamos...
+
+## Contenido
+
+| Capitulo | Nombre  |
+|-------|---------|
+| 1 | [Sensor de Turbidez]() |
+| 2 | []() |
+| 3 | []() |
+| 4 | []() |
+| 5 | []() |
+
+## Créditos y agradecimientos
+
+* [Web oficial Keyestudio](https://www.keyestudio.com)
+ 
+## Autor
+
+[Federico Coca Caba](https://github.com/fgcoca)
+
+[@fgcoca](https://twitter.com/fgcoca)
+
+## Licencia
+
+![](https://github.com/fgcoca/microbit/blob/master/Portada/licencia.png)
+
