@@ -35,7 +35,7 @@ Vamos a ver la aplicación analógica y digital del sensor y haremos las pruebas
 El siguiente código escrito en el IDE de Arduino nos permite obtener lecturas básicas del sensor y enviarlas al monitor serie
 
 ***
-`/* ---------------------------------------------------------------------------------------------------------- 
+/* ---------------------------------------------------------------------------------------------------------- 
  
 // Programa...: Lectura-basica.ino   
 
@@ -62,7 +62,7 @@ void loop() {
   Serial.print(Tension);  
   Serial.println(" V");  
   delay(3000);  
-}`
+}
 ***
 Puedes [descargar](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Programas/Lectura-basica/Lectura-basica.ino) el archivo **Lectura-basica.ino** si te resulta más cómodo.
 
