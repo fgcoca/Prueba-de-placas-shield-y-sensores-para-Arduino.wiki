@@ -161,7 +161,7 @@ El montaje es el mismo que en el ejercicio anterior.
 Los resultados de las pruebas sobre el set de medida las vemos en la gráfica siguiente:  
 ![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Medida-NTU.png)   
 # Referencias y agradecimientos
-*[Keyestudio](https://www.keyestudio.com/)  
-*[DFRobot](https://wiki.dfrobot.com/)  
-*[TeachMeMicro-TMM](https://www.teachmemicro.com)
+* [Keyestudio](https://www.keyestudio.com/)  
+* [DFRobot](https://wiki.dfrobot.com/)  
+* [TeachMeMicro-TMM](https://www.teachmemicro.com)
 
