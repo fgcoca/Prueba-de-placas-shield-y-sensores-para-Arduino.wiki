@@ -27,6 +27,8 @@ En la imagen vemos dos gráficas que establecen la relación entre la turbidez y
 ![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/relaciones.png)
 
 # Ejemplos de uso del sensor
+Vamos a ver la aplicación analógica y digital del sensor y haremos las pruebas sobre un set preparado con tres grados de turbidez a partir de agua del grifo, turbidez alta y media creadas a partir de la disolución de café en agua. En la figura vemos el aspecto. En los cambios de un vaso a otro se procederá a limpiar el sensor.
+[](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/vasos.png)
 
 ## Lectura básica analógica
 
