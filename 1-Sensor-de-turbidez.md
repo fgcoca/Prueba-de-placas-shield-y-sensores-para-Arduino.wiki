@@ -99,9 +99,8 @@ Puedes [descargar](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-
 El montaje es el de la imagen siguiente:
 ![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Montaje-analog.png)  
 Los resultados los vemos en la gráfica siguiente:
-![]()
-
-Esta es una tabla de referencia para el mapeo desde el voltaje de salida a la NTU de acuerdo con diferentes temperaturas. p.ej. Si deja el sensor en agua pura, es decir, NTU <0.5, debería emitir "4.1 ± 0.3V" cuando la temperatura es de 10 ~ 50 ℃.
+![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Lectura-tension.png)  
+Observamos como la tensión está en un valor de 4.1 ± 0.3V para el ajuste del potenciometro realizado en el ejercicio anterior. Si hemos realizado el ajuste con agua pura y una temperatura comprendida entre 15 y 40 ºC tenemos un valor de NTU  < 0.5, lo que indica que el ajuste, y por tanto la calibración son correctos. 
 
 ## Lectura en Unidades Nefelométricas de turbidez (MNU)
 
