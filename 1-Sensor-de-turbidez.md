@@ -22,7 +22,7 @@ El modo de operación se selecciona mediante un interruptor deslizante, siendo l
   - Peso: 18g
 
 # Curvas características
-En la imagen vemos dos gráficas que establecen la relación entre la turbidez y la tensión medida por el sensor. La de la derecha es más precisa y además nos da directamente la medida en MNU por lo que será la que usemos en nuestros ejemplos.
+En la imagen vemos dos gráficas que establecen la relación entre la turbidez y la tensión medida por el sensor. La de la derecha es más precisa y además nos da directamente la medida en NTU por lo que será la que usemos en nuestros ejemplos.
 
 ![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/relaciones.png)
 
@@ -95,16 +95,69 @@ void loop() {
   delay(3000);  
 }
 ***
-Puedes [descargar](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Programas/Lectura-basica/Lectura-basica.ino) el archivo **Lectura-basica.ino** si te resulta más cómodo.
+Puedes [descargar](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Programas/Lectura-basica/Lectura-basica.ino) el archivo **Lectura-basica.ino** si te resulta más cómodo.  
 El montaje es el de la imagen siguiente:
 ![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Montaje-analog.png)  
 Los resultados los vemos en la gráfica siguiente:
 ![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Lectura-tension.png)  
 Observamos como la tensión está en un valor de 4.1 ± 0.3V para el ajuste del potenciometro realizado en el ejercicio anterior. Si hemos realizado el ajuste con agua pura y una temperatura comprendida entre 15 y 40 ºC tenemos un valor de NTU  < 0.5, lo que indica que el ajuste, y por tanto la calibración son correctos. 
 
-## Lectura en Unidades Nefelométricas de turbidez (MNU)
+## Lectura en Unidades Nefelométricas de turbidez (NTU)
+Finalmente vamos a realizar un ejercicio de medida de la turbidez del agua expresando el resultado en unidades nefelométricas.  
+El código del programa es el siguiente:  
 
+***
+/* ----------------------------------------------------------------------------------------------------------  
+// Programa...: Lectura-NTU.ino   
+// Autor......: @fgcoca (octubre-2019)  
+// Descripción: Visualización del valor de tensión y de turbidez en NTU en el terminal serie.  
+// ---------------------------------------------------------------------------------------------------------- */  
+#define Turbidy_sensor A0   
+float Tension = 0.0;  
+float NTU = 0.0;  
+void setup() {   
+  Serial.begin(9600); // Velocidad de comunicación  
+  Serial.println("Lectura del sensor de turbidez y expresión del resultado en unidades nefelometricas");  
+  Serial.println("===================================================================================");  
+  Serial.println(" ");  
+  Serial.println("Tension\tNTU");   
+  Serial.println("-------\t---");  
+}  
+void loop() {  
+  Tension = 0;  
+  Tension = analogRead(Turbidy_sensor)/1024*5; // Mapeo de la lectura analógica  
+  //Para compensar el ruido producido en el sensor tomamos 500 muestras y obtenemos la media  
+  for(int i=0; i<500; i++)  
+    {  
+      Tension += ((float)analogRead(Turbidy_sensor)/1024)*5;  
+    }  
+    Tension = Tension/500;  
+    Tension = redondeo(Tension,1);  
+    //Para ajustarnos a la gráfica de la derecha  
+    if(Tension < 2.5){  
+      NTU = 3000;  
+    }else{  
+      NTU = -1120.4*square(Tension)+5742.3*Tension-4352.9;   
+    }  
+  //Envio de valores y textos al terminal serie  
+  Serial.print(Tension);  
+  Serial.print(" V");  
+  Serial.print("\t");  
+  Serial.print(NTU);  
+  Serial.println(" NTU");  
+  delay(5000);  
+}  
 
+float redondeo(float p_entera, int p_decimal)  
+{  
+  float multiplicador = powf( 10.0f, p_decimal);  //redondeo a 2 decimales  
+  p_entera = roundf(p_entera * multiplicador) / multiplicador;  
+  return p_entera;  
+}
+
+***
+Puedes [descargar]() el archivo **Lectura-basica.ino** si te resulta más cómodo.  
+El montaje es el mismo que en el ejercicio anterior.  
 
  
 
@@ -115,3 +168,5 @@ https://wiki.dfrobot.com/Turbidity_sensor_SKU__SEN0189
 https://www.dfrobot.com/product-1394.html
 
 https://www.teachmemicro.com/arduino-turbidity-sensor/
+
+***
