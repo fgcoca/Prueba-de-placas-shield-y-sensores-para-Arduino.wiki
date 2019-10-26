@@ -159,14 +159,9 @@ float redondeo(float p_entera, int p_decimal)
 Puedes [descargar](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Programas/Lectura-NTU/Lectura-NTU.ino) el archivo **Lectura-NTU.ino** si te resulta más cómodo.   
 El montaje es el mismo que en el ejercicio anterior.  
 Los resultados de las pruebas sobre el set de medida las vemos en la gráfica siguiente:  
-![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Medida-NTU.png) 
- 
-
-
-
-https://wiki.dfrobot.com/Turbidity_sensor_SKU__SEN0189
-
-https://www.dfrobot.com/product-1394.html
-
-https://www.teachmemicro.com/arduino-turbidity-sensor/
+![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Medida-NTU.png)   
+# Referencias y agradecimientos
+*[Keyestudio](https://www.keyestudio.com/)  
+*[DFRobot](https://wiki.dfrobot.com/)  
+*[TeachMeMicro-TMM](https://www.teachmemicro.com)
 
