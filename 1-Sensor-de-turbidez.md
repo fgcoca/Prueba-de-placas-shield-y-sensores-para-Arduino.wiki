@@ -27,10 +27,45 @@ En la imagen vemos dos gráficas que establecen la relación entre la turbidez y
 ![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/relaciones.png)
 
 # Ejemplos de uso del sensor
-Vamos a ver la aplicación analógica y digital del sensor y haremos las pruebas sobre un set preparado con tres grados de turbidez a partir de agua del grifo, turbidez alta y media creadas a partir de la disolución de café en agua. En la figura vemos el aspecto. En los cambios de un vaso a otro se procederá a limpiar el sensor.
-[](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/vasos.png)
+Vamos a ver la aplicación analógica y digital del sensor y haremos las pruebas sobre un set preparado con tres grados de turbidez a partir de agua del grifo, turbidez alta y media creadas a partir de la disolución de café en agua. En la figura vemos el aspecto. 
+
+![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/vasos.png)
 
 ## Lectura básica analógica
+El siguiente código escrito en el IDE de Arduino nos permite obtener lecturas básicas del sensor y enviarlas al monitor serie
+
+***
+`/* ----------------------------------------------------------------------------------------------------------  
+// Programa...: Lectura-basica.ino   
+// Autor......: @fgcoca (octubre-2019)  
+// Descripción: Visualización del valor de tensión del sensor de turbidez en el terminal serie.  
+// ---------------------------------------------------------------------------------------------------------- */  
+#define Turbidy_sensor A0   
+int TurbidySensorValue = 0;  
+float Tension = 0.0;  
+void setup() {  
+  Serial.begin(9600); // Velocidad de comunicación  
+  Serial.println("Prueba de lectura del sensor de turbidez");  
+  Serial.println("========================================");  
+  Serial.println(" ");  
+  Serial.println("Lectura analogica\tTension");   
+  Serial.println("-----------------\t-------");  
+}  
+void loop() {  
+  TurbidySensorValue = analogRead(Turbidy_sensor); // Lectura del pin analógico 0  
+  Tension = TurbidySensorValue * (5.0 / 1024.0); // Mapeo de la lectura analógica  
+  //Envio de valores y textos al terminal serie  
+  Serial.print(TurbidySensorValue);   
+  Serial.print("\t\t\t");  
+  Serial.print(Tension);  
+  Serial.println(" V");  
+  delay(3000);  
+}`
+***
+Puedes [descargar](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Programas/Lectura-basica/Lectura-basica.ino) el archivo **Lectura-basica.ino** si te resulta más cómodo.
+
+Los resultados los vemos en la gráfica siguiente:
+![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Lectura-tension.png)
 
 ## Lectura en Unidades Nefelométricas de turbidez (MNU)
 
