@@ -31,8 +31,41 @@ Vamos a ver la aplicación analógica y digital del sensor y haremos las pruebas
 
 ![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/vasos.png)
 
+## Lectura digital. Calibración
+Vamos a realizar la prueba mas sencilla del sensor que nos servirá para su calibración. Se trata de realizar el siguiente programa:
+
+***
+/* ----------------------------------------------------------------------------------------------------------  
+// Programa...: Lectura-digital.ino   
+// Autor......: @fgcoca (octubre-2019)  
+// Descripción: Visualización en el LED onboard (pin 13) del ajuste del potenciometro cómo valor digital.  
+// ---------------------------------------------------------------------------------------------------------- */  
+#define Turbidy_sensor 2 //Conectamos el sensor al pin digital 2  
+//Poner el interruptor el posición D  
+const int ledPin = 13; //Led onboard  
+
+void setup() {  
+  pinMode(ledPin, OUTPUT); //Configuramos pin 13 como salida  
+  pinMode(Turbidy_sensor, INPUT); //Configuramos el pin del sensor de turbidez como entrada  
+}  
+void loop() {  
+  if(digitalRead(Turbidy_sensor)==LOW){  //Lectura de la señal del sensor  
+    digitalWrite(ledPin, HIGH);  //Si el sensor indica nivel bajo (LOW) encendemos el LED  
+  }  
+  else{  
+    digitalWrite(ledPin, LOW);    //Si el sensor indica nivel alto (HIGH) encendemos el LED  
+  }  
+}
+
+***
+El montaje lo vemos en la imagen siguiente:
+
+![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Montaje-digital.png)    
+Introducimos el sensor en agua limpia (si es agua destilada será más fiable la calibración) y vamos retocando la posición del potenciometro hasta que el diodo LED asociado al pin 13 se encienda o se apague dependiendo de la posición en la que estuviese. Justo en el momento del cambio debemos girarlo muy suavemente hasta que el LED permanezca apagado. Probamos a introducir el sensor en las muestras turbias para comprobar que el el LED se enciende. Esta será la posición de calibrado que comprobaremos en el siguiente ejemplo.    
+Puedes [descargar](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Programas/Lectura-digital/Lectura-digital.ino) el archivo **Lectura-digital.ino** si te resulta más cómodo.  
+
 ## Lectura básica analógica
-El siguiente código escrito en el IDE de Arduino nos permite obtener lecturas básicas del sensor y enviarlas al monitor serie
+El siguiente código escrito en el IDE de Arduino nos permite obtener lecturas básicas del sensor y enviarlas al monitor serie.
 
 ***
 /* ----------------------------------------------------------------------------------------------------------   
@@ -64,12 +97,16 @@ void loop() {
 ***
 Puedes [descargar](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Programas/Lectura-basica/Lectura-basica.ino) el archivo **Lectura-basica.ino** si te resulta más cómodo.
 
+
+
 Los resultados los vemos en la gráfica siguiente:
 ![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Lectura-tension.png)
 
+Esta es una tabla de referencia para el mapeo desde el voltaje de salida a la NTU de acuerdo con diferentes temperaturas. p.ej. Si deja el sensor en agua pura, es decir, NTU <0.5, debería emitir "4.1 ± 0.3V" cuando la temperatura es de 10 ~ 50 ℃.
+
 ## Lectura en Unidades Nefelométricas de turbidez (MNU)
 
-## Lectura digital
+
 
  
 
