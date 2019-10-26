@@ -36,9 +36,7 @@ El siguiente código escrito en el IDE de Arduino nos permite obtener lecturas b
 
 ***
 /* ---------------------------------------------------------------------------------------------------------- 
- 
 // Programa...: Lectura-basica.ino   
-
 // Autor......: @fgcoca (octubre-2019)  
 // Descripción: Visualización del valor de tensión del sensor de turbidez en el terminal serie.  
 // ---------------------------------------------------------------------------------------------------------- */  
