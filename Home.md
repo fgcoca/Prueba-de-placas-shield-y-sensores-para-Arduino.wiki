@@ -3,7 +3,9 @@ Bienvenido a la wiki de Prueba de placas de control, shield y sensores para Ardu
 # Keyestudio
 Las placas controladoras que más utilizaré son las de las imágenes, aunque también se verán y analizarán otras de essta marca y de otras marcas.
 
-![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/0-Portada/UNO-con-pines.png) | ![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/0-Portada/UNO-easy-plug.png)
+Con pines | Easy plug
+-- | --
+![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/0-Portada/UNO-con-pines-mini.png) | ![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/0-Portada/UNO-easy-plug-mini.png)
 
 Estas placas se pueden programar tanto de forma visual o bloques como mediante código,
   * ArduinoBlocks, un editor gráfico online gratuito.
