@@ -96,11 +96,10 @@ void loop() {
 }
 ***
 Puedes [descargar](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Programas/Lectura-basica/Lectura-basica.ino) el archivo **Lectura-basica.ino** si te resulta más cómodo.
-
-
-
+El montaje es el de la imagen siguiente:
+![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Montaje-analog.png)  
 Los resultados los vemos en la gráfica siguiente:
-![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Lectura-tension.png)
+![]()
 
 Esta es una tabla de referencia para el mapeo desde el voltaje de salida a la NTU de acuerdo con diferentes temperaturas. p.ej. Si deja el sensor en agua pura, es decir, NTU <0.5, debería emitir "4.1 ± 0.3V" cuando la temperatura es de 10 ~ 50 ℃.
 
