@@ -35,7 +35,7 @@ Vamos a ver la aplicación analógica y digital del sensor y haremos las pruebas
 El siguiente código escrito en el IDE de Arduino nos permite obtener lecturas básicas del sensor y enviarlas al monitor serie
 
 ***
-/* ---------------------------------------------------------------------------------------------------------- 
+/* ----------------------------------------------------------------------------------------------------------   
 // Programa...: Lectura-basica.ino   
 // Autor......: @fgcoca (octubre-2019)  
 // Descripción: Visualización del valor de tensión del sensor de turbidez en el terminal serie.  
