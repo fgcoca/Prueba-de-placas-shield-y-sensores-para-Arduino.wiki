@@ -22,7 +22,7 @@ Comenzamos...
 
 | Capitulo | Nombre  |
 |-------|---------|
-| 1 | [Sensor de Turbidez]() |
+| 1 | [Sensor de Turbidez](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/wiki/1-Sensor-de-turbidez) |
 | 2 | []() |
 | 3 | []() |
 | 4 | []() |
