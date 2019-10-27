@@ -33,6 +33,7 @@ Vamos a ver la aplicación analógica y digital del sensor y haremos las pruebas
 
 ## Lectura digital. Calibración
 - **POSICIÓN DEL INTERRUPTOR: D**  
+
 Vamos a realizar la prueba mas sencilla del sensor que nos servirá para su calibración. Se trata de realizar el siguiente programa:
 
 ***
@@ -67,6 +68,7 @@ Puedes [descargar](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-
 
 ## Lectura básica analógica
 - **POSICIÓN DEL INTERRUPTOR: A** 
+
 El siguiente código escrito en el IDE de Arduino nos permite obtener lecturas básicas del sensor y enviarlas al monitor serie.
 
 ***
@@ -106,6 +108,7 @@ Observamos como la tensión está en un valor de 4.1 ± 0.3V para el ajuste del 
 
 ## Lectura en Unidades Nefelométricas de turbidez (NTU)
 - **POSICIÓN DEL INTERRUPTOR: A** 
+
 Finalmente vamos a realizar un ejercicio de medida de la turbidez del agua expresando el resultado en unidades nefelométricas.  
 El código del programa es el siguiente:  
 
