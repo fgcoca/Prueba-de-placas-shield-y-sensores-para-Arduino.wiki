@@ -32,6 +32,7 @@ Vamos a ver la aplicación analógica y digital del sensor y haremos las pruebas
 ![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/vasos.png)
 
 ## Lectura digital. Calibración
+- **POSICIÓN DEL INTERRUPTOR: D**  
 Vamos a realizar la prueba mas sencilla del sensor que nos servirá para su calibración. Se trata de realizar el siguiente programa:
 
 ***
@@ -65,6 +66,7 @@ Introducimos el sensor en agua limpia (si es agua destilada será más fiable la
 Puedes [descargar](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Programas/Lectura-digital/Lectura-digital.ino) el archivo **Lectura-digital.ino** si te resulta más cómodo.  
 
 ## Lectura básica analógica
+- **POSICIÓN DEL INTERRUPTOR: A** 
 El siguiente código escrito en el IDE de Arduino nos permite obtener lecturas básicas del sensor y enviarlas al monitor serie.
 
 ***
@@ -103,6 +105,7 @@ Los resultados los vemos en la gráfica siguiente:
 Observamos como la tensión está en un valor de 4.1 ± 0.3V para el ajuste del potenciometro realizado en el ejercicio anterior. Si hemos realizado el ajuste con agua pura y una temperatura comprendida entre 15 y 40 ºC tenemos un valor de NTU  < 0.5, lo que indica que el ajuste, y por tanto la calibración son correctos. 
 
 ## Lectura en Unidades Nefelométricas de turbidez (NTU)
+- **POSICIÓN DEL INTERRUPTOR: A** 
 Finalmente vamos a realizar un ejercicio de medida de la turbidez del agua expresando el resultado en unidades nefelométricas.  
 El código del programa es el siguiente:  
 
