@@ -29,7 +29,7 @@ Para poder trabajar con este sensor necesitamos descargarnos e instalar la [libr
 Si necesitas saber mas sobre librerías en Arduino u otras muchas cosas te recomiendo visitar la web de Luis del Valle [Programarfacil](https://programarfacil.com/) y en concreto la entrada del blog [Cómo instalar una librería de Arduino en el entorno de desarrollo](https://programarfacil.com/blog/arduino-blog/instalar-una-libreria-de-arduino/) para aprender todo sobre las librerias.  
 La propia librería incluye dos ejemplos de uso y en base a ellos vamos a desarrollar el código para las pruebas del sensor.  
 ## Prueba inicial  
-Vamos a tomar lectura de los datos del sensor y mostrar los resultados por el puerto serie. El código del programa es el siguiente:  
+Vamos a tomar lectura de los datos del sensor y mostrar los resultados por el puerto serie. El código del programa ([clic para descargar](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/2-%20Sensor%20CCS811%20de%20CO2%20y%20temperatura/Programas/Prueba-inicial/Prueba-inicial.ino)) es el siguiente:  
 ***
 ~~~  
 #include "Adafruit_CCS811.h"
@@ -46,7 +46,7 @@ void setup() {
   //calibración del sensor de temperatura
   while(!ccs.available());
   float temperatura = ccs.calculateTemperature();
-  ccs.setTempOffset(temperatura - 25.0);
+  ccs.setTempOffset(temperatura - 20.0); //ajuste temperatura
 }
 
 void loop() {
@@ -55,20 +55,23 @@ void loop() {
     if(!ccs.readData()){ //si no está tomando lectura enviar datos
       Serial.print("CO2: ");
       Serial.print(ccs.geteCO2());
-      Serial.print("ppm, TVOC: ");
+      Serial.print(" ppm, TVOC: ");
       Serial.print(ccs.getTVOC());
-      Serial.print("ppb   Temp:");
-      Serial.println(temperatura);
+      Serial.print(" ppb  ---  Temperatura: ");
+      Serial.print(temperatura);
+      Serial.println(" *C");
     }
     else{
       Serial.println("¡ ERROR !");
       while(1);
     }
   }
-  delay(500);
+  delay(5000);
 }
 ~~~  
 ***  
+En la imagen siguiente podemos ver los resultados comentados.  
+[[https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/2-%20Sensor%20CCS811%20de%20CO2%20y%20temperatura/test_basico.png]]  
 
 
  
