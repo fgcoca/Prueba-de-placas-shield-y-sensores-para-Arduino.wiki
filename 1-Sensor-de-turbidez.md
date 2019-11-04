@@ -73,7 +73,8 @@ Puedes [descargar](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-
 
 El siguiente código escrito en el IDE de Arduino nos permite obtener lecturas básicas del sensor y enviarlas al monitor serie.
 
-***
+***  
+~~~  
 /* ----------------------------------------------------------------------------------------------------------   
 // Programa...: Lectura-basica.ino   
 // Autor......: @fgcoca (octubre-2019)  
@@ -99,7 +100,8 @@ void loop() {
   Serial.print(Tension);  
   Serial.println(" V");  
   delay(3000);  
-}
+}  
+~~~  
 ***
 Puedes [descargar](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Programas/Lectura-basica/Lectura-basica.ino) el archivo **Lectura-basica.ino** si te resulta más cómodo.  
 El montaje es el de la imagen siguiente:
@@ -114,7 +116,8 @@ Observamos como la tensión está en un valor de 4.1 ± 0.3V para el ajuste del 
 Finalmente vamos a realizar un ejercicio de medida de la turbidez del agua expresando el resultado en unidades nefelométricas.  
 El código del programa es el siguiente:  
 
-***
+***  
+~~~  
 /* ----------------------------------------------------------------------------------------------------------  
 // Programa...: Lectura-NTU.ino   
 // Autor......: @fgcoca (octubre-2019)  
@@ -161,8 +164,8 @@ float redondeo(float p_entera, int p_decimal)
   float multiplicador = powf( 10.0f, p_decimal);  //redondeo a 2 decimales  
   p_entera = roundf(p_entera * multiplicador) / multiplicador;  
   return p_entera;  
-}
-
+}  
+~~~  
 ***
 Puedes [descargar](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/1-Sensor-turbidez/Programas/Lectura-NTU/Lectura-NTU.ino) el archivo **Lectura-NTU.ino** si te resulta más cómodo.   
 El montaje es el mismo que en el ejercicio anterior.  
