@@ -7,6 +7,7 @@ Algunos ejemplos de compuestos orgánicos volátiles son:
 * Naturales: isopreno, pineno y limoneno  
 * Artificiales: benceno, tolueno, nitrobenceno  
 * Otros ejemplos: formaldehído, clorobenceno, disolventes como tolueno, xileno, acetona y tetracloroetileno.  
+
 En esta [wiki](https://wiki.keyestudio.com/KS0457_keyestudio_CCS811_Carbon_Dioxide_Temperature_Air_Quality_Sensor) tenemos toda la información original del sensor que tiene el aspecto de la imagen siguiente.  
 [[https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/2-%20Sensor%20CCS811%20de%20CO2%20y%20temperatura/CCS811.png]]  
 # Especificaciones  
