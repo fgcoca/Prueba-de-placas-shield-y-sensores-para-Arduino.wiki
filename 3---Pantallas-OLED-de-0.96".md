@@ -3,7 +3,7 @@
 
 
 
-
+https://www.diarioelectronicohoy.com/blog/pantalla-oled-0-96
 
 modular  
 https://www.keyestudio.com/-p0442.html  
