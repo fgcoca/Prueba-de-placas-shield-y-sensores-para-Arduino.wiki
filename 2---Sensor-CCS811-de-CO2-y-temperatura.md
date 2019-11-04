@@ -8,7 +8,7 @@ Algunos ejemplos de compuestos orgánicos volátiles son:
 * Artificiales: benceno, tolueno, nitrobenceno  
 * Otros ejemplos: formaldehído, clorobenceno, disolventes como tolueno, xileno, acetona y tetracloroetileno.  
 
-En esta [wiki](https://wiki.keyestudio.com/KS0457_keyestudio_CCS811_Carbon_Dioxide_Temperature_Air_Quality_Sensor) tenemos toda la información original del sensor que tiene el aspecto de la imagen siguiente.  
+En esta [wiki](https://wiki.keyestudio.com/KS0457_keyestudio_CCS811_Carbon_Dioxide_Temperature_Air_Quality_Sensor) tenemos toda la información original del sensor KS0457 CCS811 de keyestudio que tiene el aspecto de la imagen siguiente.  
 [[https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/2-%20Sensor%20CCS811%20de%20CO2%20y%20temperatura/CCS811.png]]  
 # Especificaciones  
 * Tensión de alimentación: 5V DC  
@@ -17,7 +17,9 @@ En esta [wiki](https://wiki.keyestudio.com/KS0457_keyestudio_CCS811_Carbon_Dioxi
 * Rango de medida eCO2: 400-8192 ppm  
 * Rango de medida TVOC: 0 to 1187 ppb  
 * Temperatura de trabajo: -25 ~ +65℃  
-
+# Distribución de patillas  
+En la imagen siguiente vemos el pinout del dispositivo.  
+[[https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/2-%20Sensor%20CCS811%20de%20CO2%20y%20temperatura/pin-out.png]]  
 
 
 
