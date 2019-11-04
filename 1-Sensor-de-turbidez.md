@@ -36,7 +36,9 @@ Vamos a ver la aplicación analógica y digital del sensor y haremos las pruebas
 
 Vamos a realizar la prueba mas sencilla del sensor que nos servirá para su calibración. Se trata de realizar el siguiente programa:
 
-***
+
+***  
+~~~  
 /* ----------------------------------------------------------------------------------------------------------  
 // Programa...: Lectura-digital.ino   
 // Autor......: @fgcoca (octubre-2019)  
@@ -57,8 +59,8 @@ void loop() {
   else{  
     digitalWrite(ledPin, LOW);    //Si el sensor indica nivel alto (HIGH) encendemos el LED  
   }  
-}
-
+}  
+~~~  
 ***
 El montaje lo vemos en la imagen siguiente:
 
