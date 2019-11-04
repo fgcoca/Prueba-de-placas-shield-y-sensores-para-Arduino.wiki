@@ -20,8 +20,17 @@ En esta [wiki](https://wiki.keyestudio.com/KS0457_keyestudio_CCS811_Carbon_Dioxi
 # Distribución de patillas  
 En la imagen siguiente vemos el pinout del dispositivo.  
 [[https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/2-%20Sensor%20CCS811%20de%20CO2%20y%20temperatura/pin-out.png]]  
+# Conexionado  
+El conexionado básico del sensor lo vemos en la imagen siguiente que ha sido extraida de su wiki.  
+[[https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/2-%20Sensor%20CCS811%20de%20CO2%20y%20temperatura/conex.png]]  
+# Prueba del sensor CCS811  
+## Librería  
+Para poder trabajar con este sensor necesitamos descargarnos e instalar la [librería Adafruit CCS811](https://github.com/adafruit/Adafruit_CCS811) que está disponible en el enlace.  
+Si necesitas saber mas sobre librerías en Arduino u otras muchas cosas te recomiendo visitar la web de Luis del Valle [Programarfacil](https://programarfacil.com/) y en concreto la entrada del blog [Cómo instalar una librería de Arduino en el entorno de desarrollo](https://programarfacil.com/blog/arduino-blog/instalar-una-libreria-de-arduino/) para aprender todo sobre las librerias.  
+La propia librería incluye dos ejemplos de uso y en base a ellos vamos a desarrollar el código para las pruebas del sensor.  
+## Prueba inicial  
 
-
+ 
 
 
 https://learn.adafruit.com/adafruit-ccs811-air-quality-sensor/pinouts  
