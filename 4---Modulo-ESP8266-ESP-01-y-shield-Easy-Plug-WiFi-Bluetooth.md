@@ -57,7 +57,10 @@ En este momento reflexionamos sobre el uso de Rx y Tx ya que si los estamos util
 2. Los modos de trabajo se indican cuando se resetea o reinicia la placa. Una vez que tengamos el modo de ejecución podemos conectar cualquier componente a estos pines.
 
 Los programas los podemos subir a nuestro ESP-01 mediante el IDE de Arduino, que no vamos a explicar aquí por razones obvias, o por medio de un convertidor USB-serie igual o similar al de la imagen.
+
 ![](https://github.com/fgcoca/Prueba-de-placas-shield-y-sensores-para-Arduino/blob/master/4-ESP8266-ESP01/adaptador.png)
+
+
 
 
 
